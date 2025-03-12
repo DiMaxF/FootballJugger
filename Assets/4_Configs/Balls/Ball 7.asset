@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ef6af70ef76adf459ffd86c49d70e49, type: 3}
+  m_Name: Ball 7
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: 366253f0fba9a5a43a58d38deeafea3e, type: 3}
+  mass: 2
+  material: {fileID: 6200000, guid: 9d56501e0605ed94fa6c1ac800a7ef3b, type: 2}

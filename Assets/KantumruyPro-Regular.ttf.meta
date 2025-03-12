@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: a30df838bb9f86d4da130806ca16f7e4
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Kantumruy Pro
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 578046ef71a53354e83b6643eb4feacb, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

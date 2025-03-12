@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08fa25f82934eb340af7ed0107255b7d, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: 
+  challenges:
+  - {fileID: 11400000, guid: 205f8e40d97ed6449939d3e58cfd09d7, type: 2}
+  - {fileID: 11400000, guid: 047c8bb72f544594a9154f5fbe33c07a, type: 2}
+  - {fileID: 11400000, guid: 094804be0b2fd4944bbefc8d9e497c44, type: 2}
+  - {fileID: 11400000, guid: 9e896eb94050fcf4da10cbb24af8ad7b, type: 2}
+  - {fileID: 11400000, guid: 1111bbe2a8b11be4aaece6fcc8bb4339, type: 2}
+  - {fileID: 11400000, guid: 66ce3e967d3a87140a5618fcc630b52d, type: 2}
+  balls:
+  - {fileID: 11400000, guid: d429c4aecd1b8e74086f5a273af41f12, type: 2}
+  - {fileID: 11400000, guid: 93f773eb52493b44eb9dc4441edc4f66, type: 2}
+  - {fileID: 11400000, guid: b639aa10634be97418589db5f0b8a16e, type: 2}
+  - {fileID: 11400000, guid: 7418d2e37db0c1948934a5fc77ac1f69, type: 2}
+  - {fileID: 11400000, guid: e8e934aa9541ed1429065b1182e74d36, type: 2}
+  - {fileID: 11400000, guid: 79f65bd56a693d54da67a0c98fa05678, type: 2}
+  - {fileID: 11400000, guid: ae6215b7733dae149b8420ae8fa87f27, type: 2}
+  - {fileID: 11400000, guid: d1d0dd782292c104c9bbe9b2ec9c0856, type: 2}
+  - {fileID: 11400000, guid: b68c9161041c93846b71538b73276fbb, type: 2}
