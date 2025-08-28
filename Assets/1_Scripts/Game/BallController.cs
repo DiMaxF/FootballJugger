@@ -62,7 +62,7 @@ public class BallController : MonoBehaviour
         float horizontalDirection = (tapPos.x < ballPos.x) ? 1f : -1f;
         ball.Rigidbody2D.AddTorque(horizontalDirection * -20);
         Vector2 force = new Vector2(tapForce * horizontalDirection, tapForce * verticalDirection);
-        ball.Rigidbody2D.velocity = force;
+        ball.Rigidbody2D.linearVelocity = force;
         
 
 
@@ -134,7 +134,7 @@ public class BallController : MonoBehaviour
         if (currentComboCircle != null)
         {
             float scaleDifference = Mathf.Abs(currentComboCircle.transform.localScale.x - ball.transform.localScale.x);
-            canScoreCombo = scaleDifference < 0.1f && ball.Rigidbody2D.velocity.y < 0 && comboTimer <= maxComboTime;
+            canScoreCombo = scaleDifference < 0.1f && ball.Rigidbody2D.linearVelocity.y < 0 && comboTimer <= maxComboTime;
         }
         else
         {
@@ -147,7 +147,7 @@ public class BallController : MonoBehaviour
     {
         float currentHeight = ball.transform.position.y - DisplayManager.BottomY;
         float g = Physics2D.gravity.y * ball.Rigidbody2D.gravityScale;
-        float v0 = ball.Rigidbody2D.velocity.y;
+        float v0 = ball.Rigidbody2D.linearVelocity.y;
 
         float timeToPeak = v0 > 0 ? -v0 / g : 0;
         float peakHeight = v0 > 0 ? currentHeight + (v0 * v0) / (2 * -g) : currentHeight;
@@ -172,7 +172,7 @@ public class BallController : MonoBehaviour
     void ResetGame()
     {
         ball.transform.position = startPosition;
-        ball.Rigidbody2D.velocity = Vector2.zero;
+        ball.Rigidbody2D.linearVelocity = Vector2.zero;
         comboTimer = 0f;
         comboCount = 0;
 
