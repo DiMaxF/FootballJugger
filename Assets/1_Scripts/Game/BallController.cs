@@ -80,6 +80,7 @@ public class BallController : MonoBehaviour
             gameManager.AddScore(1);
         }
         SpawnComboCircle();
+        NativeShell.Vibrate();
     }
 
     private void ComboSuccess()

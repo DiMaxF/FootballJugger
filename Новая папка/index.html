@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Football Juggler</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; touch-action: none; }
+    #unity-canvas { width: 100%; height: 100%; background: #000; display: block; }
+    #unity-progress { position: absolute; left: 15%; right: 15%; bottom: 12%; height: 8px; background: #222; }
+    #unity-progress > div { height: 100%; width: 0; background: #f0b429; }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" width=1080 height=1920 tabindex="-1"></canvas>
+  <div id="unity-progress"><div id="unity-progress-bar"></div></div>
+  <script>
+    var canvas = document.querySelector("#unity-canvas");
+    var bar = document.querySelector("#unity-progress-bar");
+    var progressRoot = document.querySelector("#unity-progress");
+    var maxDpr = Math.min(window.devicePixelRatio || 1, 2);
+    try {
+      Object.defineProperty(window, "devicePixelRatio", { get: function () { return maxDpr; } });
+    } catch (e) {}
+    var buildUrl = "Build";
+    var config = {
+      dataUrl: buildUrl + "/8a7cbd0295ebdd9639d3273508866ae3.data.unityweb",
+      frameworkUrl: buildUrl + "/c46846f5b5c815a21eab59e5d3e4eb40.framework.js.unityweb",
+      codeUrl: buildUrl + "/d7c54950985e4b375fbb3e1605d01acb.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "DefaultCompany",
+      productName: "Football Juggler",
+      productVersion: "0.2",
+      devicePixelRatio: maxDpr
+    };
+    var script = document.createElement("script");
+    script.src = buildUrl + "/0f9fa4317e84930087eadab0f2f2a64b.loader.js";
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (p) {
+        bar.style.width = (100 * p) + "%";
+      }).then(function () {
+        progressRoot.remove();
+      });
+    };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>

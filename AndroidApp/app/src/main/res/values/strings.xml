@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Football Juggler</string>
+    <string name="play">Играть</string>
+    <string name="records">Рекорды</string>
+    <string name="share">Поделиться</string>
+    <string name="retry">Повторить</string>
+    <string name="best">Лучший результат: %1$d</string>
+    <string name="home_hint">Игра стоит в приложении и запускается без интернета.</string>
+    <string name="remind">Напоминать каждый день</string>
+    <string name="remind_note">Уведомление только если включишь переключатель.</string>
+    <string name="empty_records">Сыграй партию. Результат появится здесь.</string>
+    <string name="error_missing">Билд игры не найден. Собери WebGL и скопируй его в приложение.</string>
+    <string name="error_load">Не удалось открыть игру.</string>
+    <string name="share_text">Football Juggler. Мой рекорд: %1$d</string>
+    <string name="share_empty">Сначала сыграй партию.</string>
+    <string name="notify_ready_title">Напоминания включены</string>
+    <string name="notify_ready_text">Завтра напомним сыграть.</string>
+    <string name="notify_title">Пора пожонглировать</string>
+    <string name="notify_text">Зайди и побей рекорд.</string>
+    <string name="notify_channel">Напоминания</string>
+</resources>

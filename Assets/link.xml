@@ -1,0 +1,6 @@
+<linker>
+  <assembly fullname="DOTween" preserve="all" />
+  <assembly fullname="Assembly-CSharp">
+    <namespace fullname="DG.Tweening" preserve="all" />
+  </assembly>
+</linker>

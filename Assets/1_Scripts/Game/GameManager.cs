@@ -119,6 +119,7 @@ public class GameManager : MonoBehaviour
         {
             gameData.record = currentScore;
         }
+        if (currentScore > 0) NativeShell.SaveScore(currentScore);
     }
 
     public void GameCompleted()
@@ -137,5 +138,8 @@ public class GameManager : MonoBehaviour
         {
             gameData.record = currentScore;
         }
+        if (currentScore > 0) NativeShell.SaveScore(currentScore);
     }
+
+    public void ShareScore() => NativeShell.Share(currentScore);
 }
